@@ -1,17 +1,12 @@
 # Zeeyan Rashed · @_i.zayn
 
-
 **Freelance front-end developer · Web apps · Responsive websites**
-
 
 I build useful, clean interfaces with HTML, CSS and JavaScript, using AI assistance where it helps. My focus is straightforward: make the next action clear.
 
-
 ![Selected mobile work: Qiraat, Calyx Culture, Greater Nowhatta and Mafia Wars](./Selected_Work_01.jpg)
 
-
 ## Selected work
-
 
 | Project | What I built | Live site |
 |---|---|---|
@@ -20,9 +15,7 @@ I build useful, clean interfaces with HTML, CSS and JavaScript, using AI assista
 | **Greater Nowhatta** | Local publication with article, source and paper-style reading views | [greaternowhatta.vercel.app](https://greaternowhatta.vercel.app/) |
 | **Mafia Wars: Blackwater** | Mobile-first browser party game designed for 3–12 local players | [mafiawars-chi.vercel.app](https://mafiawars-chi.vercel.app/) |
 
-
 **Tools:** HTML · CSS · JavaScript · Responsive UI · AI-assisted development
-
 
 ## Reel editing · Cut by Zyan
 
@@ -36,6 +29,14 @@ Cinematic pacing, captions, clean cuts and motion graphics for short-form videos
 | Revisions | Two rounds included, free |
 | Delivery | Vertical MP4, ready for Reels and Shorts |
 
+### Watch a reel directly
+
+**Calyx Culture — launch reel** · 30-second silent editing sample (captions and visual effects preserved).
+
+https://github.com/user-attachments/assets/fab543a8-d540-4fbe-ac0d-cd8d4e2b95b7
+
+[Open the full before/after on Instagram](https://www.instagram.com/reel/DhpihErzeNQ/) · [See the editing portfolio and rates](https://peerlist.io/zeeyanrashed/project/cut-by-zyan--reel-editing-portfolio)
+
 **Selected edits**
 
 - [Calyx Culture launch reel — before/after](https://www.instagram.com/reel/DhpihErzeNQ/)
@@ -48,12 +49,8 @@ To request an edit, send your footage, reference style, caption language and des
 
 ## Project enquiries
 
-
 Open to small freelance website projects and feedback. Send a short description of what you want your site to do.
-
 
 [Instagram @_i.zayn](https://www.instagram.com/_i.zayn/) · [Portfolio on Peerlist](https://peerlist.io/zeeyanrashed)
 
-
 <sub>Selected live projects, December 2026. Client names and screenshots are shown for portfolio reference; rights remain with their respective owners. No private source code or customer data is included in this showcase.</sub>
-
